@@ -1,0 +1,12 @@
+{
+  "name": "stitch-skills",
+  "description": "Knitting and crochet help for Claude",
+  "owner": { "name": "monikagacsi" },
+  "plugins": [
+    {
+      "name": "stitch-skills",
+      "source": "./",
+      "description": "Knitting and crochet help with calculated, not guessed, numbers."
+    }
+  ]
+}

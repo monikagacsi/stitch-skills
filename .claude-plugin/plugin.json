@@ -1,0 +1,8 @@
+{
+  "name": "stitch-skills",
+  "displayName": "Stitch Skills",
+  "version": "1.0.0",
+  "description": "Knitting and crochet help with calculated, not guessed, numbers.",
+  "author": { "name": "monikagacsi" },
+  "license": "MIT"
+}
