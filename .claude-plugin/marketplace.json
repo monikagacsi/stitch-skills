@@ -1,12 +1,12 @@
 {
   "name": "stitch-skills",
-  "description": "Knitting and crochet help for Claude",
+  "description": "Claude skills for knitting and crochet",
   "owner": { "name": "monikagacsi" },
   "plugins": [
     {
       "name": "stitch-skills",
       "source": "./",
-      "description": "Knitting and crochet help with calculated, not guessed, numbers."
+      "description": "A Claude skill for knitters and crocheters. It calculates gauge, stitch counts and yarn amounts, resizes patterns, finds yarn substitutes and explains abbreviations."
     }
   ]
 }

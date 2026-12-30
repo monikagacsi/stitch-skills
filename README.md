@@ -2,9 +2,14 @@
 
 # Stitch Skills
 
-Knitting and crochet help for Claude, with numbers that are calculated, not guessed.
+Stitch Skills is a Claude skill for knitters and crocheters. Ask a question in your own words, and it can:
 
-Ask in your own words. Claude works out gauge, resizes stitch counts, plans shaping, tells you how much yarn to buy, suggests substitutes sold where you live, and explains abbreviations with a video. Knitting and crochet are kept separate, because the same word or number often means something different in each.
+- **Calculate** gauge, stitch counts, shaping and how much yarn to buy
+- **Resize** a pattern to your own gauge, for example when you don't have the right needle or hook
+- **Find a substitute yarn** you can buy where you live
+- **Explain abbreviations** and link a video of the technique
+
+The sums are done by a built-in calculator, so Claude doesn't guess them. Knitting and crochet are kept separate, because the same word or number often means something different in each.
 
 ## Try asking
 

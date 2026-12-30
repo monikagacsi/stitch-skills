@@ -1,8 +1,8 @@
 {
   "name": "stitch-skills",
   "displayName": "Stitch Skills",
-  "version": "1.0.0",
-  "description": "Knitting and crochet help with calculated, not guessed, numbers.",
+  "version": "1.0.1",
+  "description": "A Claude skill for knitters and crocheters. It calculates gauge, stitch counts and yarn amounts, resizes patterns, finds yarn substitutes and explains abbreviations.",
   "author": { "name": "monikagacsi" },
   "license": "MIT"
 }
