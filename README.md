@@ -85,7 +85,3 @@ STITCH_CONVERSATIONS=1 python3 -m unittest tests.test_conversations
 ```
 
 Found a wrong answer? Please open an issue with your question and what you expected.
-
-## Licence
-
-[MIT](LICENSE)
